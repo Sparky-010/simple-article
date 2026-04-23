@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      href="./favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+      .imgb{border-radius: 10px;}
+      time{color: rgb(62, 0, 128);}
+      article{
+        display: flex;
+        gap: 50px;
+        align-items: center;
+        margin: 50px 0;
+      }
+      @media (max-width: 1024px) {
+        article{
+          margin: 50px ;
+        }
+      }
+      @media (max-width: 46rem) {
+        h1{width: 400px;}
+        article{
+          margin: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 10px;
+        }
+      }
+    </style>
+
+    <title>Simple Article Listing | devChallenges.io</title>
+
+  </head>
+<body class="bg-[#f5f5f5]">
+  <main class="max-[46rem]:px-5 max-[1024px]:px-[100px] min-[1025px]:px-[250px] w-full mx-auto">
+
+    <div class="w-fit mx-auto">
+      <h1 class="text-center max-[46rem]:text-[2.5rem] md:text-[40px] font-bold mt-[50px] min-[1025px]:w-[600px]">We release interseting articles about technology</h1>
+    </div>
+    
+    <div class="w-fit mx-auto my-[50px]">
+      <img src="./Seperator.svg" alt="article-img" />
+    </div>
+    
+    <article>
+      <img class="imgb" src="./photo_1.png" alt="article-img" />
+      <div class="pt">
+        <p>
+          Unlocking the Power of Cloud Computing: A Guide to Scalable
+          Solutions
+        </p>
+        <time>November 12, 2024</time>
+      </div>
+    </article>
+
+    <article>
+      <img class="imgb" src="./photo_2.png" alt="article-img" />
+      <div>
+        <p class="pt">
+          The Future of Al: How Machine Learning is Revolutionizing Industries
+        </p>
+        <time>November 12, 2024</time>
+      </div>
+    </article>
+
+    <article>
+      <img class="imgb" src="./photo_3.png" alt="article-img" />
+
+      <div class="pt">
+        <p>
+          The Impact of 5G on Business: How Faster Networks are Transforming
+          the Way We Work
+        </p>
+        <time>November 12, 2024</time>
+      </div>
+    </article>
+  </main>
+  <div class="text-center mt-9">
+    Coded by <a href="https://sparky-010.github.io/dev" class="text-purple-500">Ndembeze Kangmoh</a> | Challenge by
+    <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
+      >devChallenges.io</a
+    >.
+  </div>
+  </body>
+</html>
